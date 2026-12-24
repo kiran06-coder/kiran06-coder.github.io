@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kiran Binger portfolio</title>
 <meta name="claude:search" content="Portfolio website of Kiran Binger, a project coordinator and PMO candidate. Sections cover about, skills, a career timeline, experience, projects, education, certifications and contact links.">
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
 <style>
-/* project-plan theme: navy header, status-green accent, career shown as a Gantt chart */
-:root{--bg:#f3f5f8;--card:#fff;--ink:#14213d;--mute:#56627a;--line:#d9dee8;--hero:#14213d;--heroink:#f3f5f8;--acc:#0f7b6c;--hi:#ffc145;
---disp:'Bricolage Grotesque',system-ui,sans-serif;--body:'IBM Plex Sans',system-ui,sans-serif}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0d1424;--card:#152036;--ink:#e8edf6;--mute:#a3aec4;--line:#293650;--hero:#080e1c;--acc:#4cc7b4}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#0d1424;--card:#152036;--ink:#e8edf6;--mute:#a3aec4;--line:#293650;--hero:#080e1c;--acc:#4cc7b4}
+/* classic theme: black and ivory with orange highlights, serif type, career shown as a Gantt chart */
+:root{--bg:#faf8f4;--card:#fff;--ink:#111111;--mute:#5c5750;--line:#e2dcd2;--hero:#111111;--heroink:#faf8f4;--acc:#a84b00;--hi:#ff8c1a;
+--disp:'Playfair Display',Georgia,serif;--body:'Source Serif 4',Georgia,serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0c0c0c;--card:#171717;--ink:#f4f1ea;--mute:#b3ada3;--line:#33302b;--hero:#000000;--acc:#ff9f40}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0c0c0c;--card:#171717;--ink:#f4f1ea;--mute:#b3ada3;--line:#33302b;--hero:#000000;--acc:#ff9f40}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--body)}
 a{color:var(--acc)}a:focus-visible{outline:3px solid var(--hi);outline-offset:3px}
@@ -29,12 +29,12 @@ h1{font-size:clamp(3rem,10vw,6rem);font-weight:800;margin:8px 0 14px}
 header .role{font-size:1.25rem;opacity:.85;max-width:38ch}
 .links{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .links a{color:var(--heroink);border:1px solid #ffffff4d;padding:9px 18px;border-radius:6px;text-decoration:none;font-weight:500}
-.links a.main{background:var(--hi);border-color:var(--hi);color:#14213d}
+.links a.main{background:var(--hi);border-color:var(--hi);color:#111111}
 nav{position:sticky;top:0;background:var(--card);border-bottom:1px solid var(--line);z-index:5}
 nav .wrap{display:flex;gap:24px;overflow-x:auto;white-space:nowrap}
 nav a{color:var(--mute);text-decoration:none;padding:14px 0;font-weight:500}nav a:hover{color:var(--ink)}
 section{padding:64px 0 0;scroll-margin-top:40px}h2{font-size:2.1rem;margin-bottom:24px}
-.avail{background:var(--hi);color:#14213d;text-align:center;padding:12px 18px;font-weight:600;font-size:1.05rem}
+.avail{background:var(--hi);color:#111111;text-align:center;padding:12px 18px;font-weight:600;font-size:1.05rem}
 .roles{margin-top:10px;max-width:60ch}.roles b{color:var(--hi)}
 .photo{float:right;width:190px;height:190px;border-radius:50%;object-fit:cover;border:4px solid var(--hi);margin:0 0 18px 24px}
 @media (max-width:640px){.photo{float:none;display:block;width:140px;height:140px;margin:0 0 18px}}
@@ -172,11 +172,20 @@ button.g:hover,button.g[aria-pressed="true"]{background:color-mix(in srgb,var(--
 .track{display:block}
 .link{background:none;border:0;color:var(--acc);font:inherit;text-decoration:underline;cursor:pointer}.hint{margin-bottom:18px;color:var(--mute)}
 #q{width:100%;max-width:360px;padding:10px 12px;margin-bottom:18px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--ink);font:inherit}
-.tags li.hit{background:var(--hi);border-color:var(--hi);color:#14213d}
+.tags li.hit{background:var(--hi);border-color:var(--hi);color:#111111}
 .card,.stats div{transition:transform .2s,box-shadow .2s}.card:hover,.stats div:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0002}
 nav a.on{color:var(--ink);box-shadow:inset 0 -3px var(--acc)}
 button:focus-visible,input:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+/* classic finish */
+.btn,.step,.links a,button.g,#q,.card,.stats div,.tags li{border-radius:2px!important}
+body{font-size:17px}h1,h2,h3{letter-spacing:0}
+header{border-bottom:4px solid var(--hi);text-align:left}
+header p.k{letter-spacing:.3em;text-transform:uppercase;font-size:.85rem}
+h2{padding-bottom:10px;border-bottom:1px solid var(--line);position:relative}
+h2::after{content:"";position:absolute;left:0;bottom:-2px;width:64px;height:3px;background:var(--hi)}
+nav a{font-variant:small-caps;letter-spacing:.06em;font-size:1.05rem}
+#net{opacity:.25}
 </style>
 <script>
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -188,7 +197,7 @@ if(n===0){w=(w+1)%words.length;d=1}else if(n===words[w].length&&d>0){d=-1;t=1500
 // network backdrop
 const c=$('#net'),x=c.getContext('2d');let W,H,P=[],m={x:-999,y:-999};
 function size(){W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;P=Array.from({length:Math.min(70,W/16|0)},()=>({x:Math.random()*W,y:Math.random()*H,u:Math.random()*.5-.25,v:Math.random()*.5-.25}));draw()}
-function draw(){x.clearRect(0,0,W,H);P.forEach((p,i)=>{x.fillStyle='#ffc145';x.fillRect(p.x-1.5,p.y-1.5,3,3);
+function draw(){x.clearRect(0,0,W,H);P.forEach((p,i)=>{x.fillStyle='#ff8c1a';x.fillRect(p.x-1.5,p.y-1.5,3,3);
 for(const q of P.slice(i+1).concat(m)){const k=Math.hypot(p.x-q.x,p.y-q.y);if(k<120){x.strokeStyle='rgba(255,255,255,'+(1-k/120)*.35+')';x.beginPath();x.moveTo(p.x,p.y);x.lineTo(q.x,q.y);x.stroke()}}})}
 function loop(){P.forEach(p=>{p.x+=p.u;p.y+=p.v;if(p.x<0||p.x>W)p.u*=-1;if(p.y<0||p.y>H)p.v*=-1});draw();requestAnimationFrame(loop)}
 addEventListener('resize',size);size();if(!still)loop();
